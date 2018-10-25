@@ -2,4 +2,4 @@
 * R Markdown (and radix)
 * Documenter.jl
 * Observable Notebook
-
+* Ruby Document format [rd] (not executable)
