@@ -9,4 +9,8 @@
 
 # notebook functions
 
-* executable
+* code executability
+* format converter
+* visualization
+* html table
+
